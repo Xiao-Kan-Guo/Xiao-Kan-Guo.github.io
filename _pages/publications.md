@@ -55,4 +55,4 @@ author_profile: true
 
 ## Novels
 
--[《戰國演義：日本戰國一百五十年演義》](files/戰國演義.pdf)
+-[《戰國演義：日本戰國一百五十年演義》](https://github.com/Xiao-Kan-Guo/Xiao-Kan-Guo.github.io/blob/master/files/%E6%88%B0%E5%9C%8B%E6%BC%94%E7%BE%A9.pdf)
