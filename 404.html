@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>页面未找到 | 郭肖侃</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <style>
+    .not-found {
+      display: grid;
+      min-height: 100vh;
+      place-items: center;
+      padding: 48px 24px;
+    }
+    .not-found-card {
+      width: min(100%, 640px);
+      padding: 48px;
+      border: 1px solid var(--line);
+      border-radius: 28px;
+      background: var(--surface);
+      box-shadow: var(--shadow-soft);
+      text-align: center;
+    }
+    .not-found-code {
+      margin-bottom: 16px;
+      color: var(--gold);
+      font-family: var(--font-serif);
+      font-size: 5.5rem;
+      font-style: italic;
+      line-height: 1;
+    }
+    .not-found h1 {
+      margin-bottom: 12px;
+      font-family: var(--font-serif);
+      font-size: clamp(2rem, 6vw, 2.8rem);
+      letter-spacing: .05em;
+    }
+    .not-found p {
+      margin-bottom: 26px;
+      color: var(--ink-soft);
+      line-height: 1.9;
+    }
+  </style>
+</head>
+<body>
+  <main class="not-found">
+    <div class="not-found-card">
+      <div class="not-found-code" aria-hidden="true">404</div>
+      <h1>页面未找到</h1>
+      <p>你访问的页面不存在，或地址已经变更。</p>
+      <a class="btn btn-primary" href="/">返回个人主页</a>
+    </div>
+  </main>
+</body>
+</html>
