@@ -1,10 +1,11 @@
 ---
 layout: archive
-title: "Talks"
-permalink: /talks/
+title: "Other Writings"
+permalink: /Other_Writings/
 author_profile: true
 ---
 
-- **Equilibrium States in Quantum Gravity** — Bohai University, September 2021.
-- **Quantum Logic in Loop Quantum Gravity** — Beijing Normal University, July 2018.
-- **Towards Information Conservation in Quantum Gravity** — Annual Meeting of the Gravitation and Relativistic Astrophysics Section, Chinese Physical Society, Yangzhou, May 2018.
+
+## Novels
+
+-[《戰國演義：日本戰國一百五十年演義》](https://github.com/Xiao-Kan-Guo/Xiao-Kan-Guo.github.io/blob/master/files/%E6%88%B0%E5%9C%8B%E6%BC%94%E7%BE%A9.pdf)
