@@ -35,7 +35,7 @@ Mathematical physics and theoretical physics, with a focus on quantum gravity an
 ## Publications
 
 - **Journal articles:** 22, including one to appear and one Editor's Pick.
-- **Preprints:** 12.
+- **Preprints:** 13.
 - **Theses:** 2.
 - **Editor's Pick:** *Transition probability spaces in loop quantum gravity*, *J. Math. Phys.* **59**, 032302 (2018).
 
