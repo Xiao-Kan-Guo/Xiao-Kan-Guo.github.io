@@ -7,7 +7,7 @@
 - 首页：个人简介、研究兴趣与联系方式
 - Publications：22 篇期刊论文、12 篇预印本、2 篇学位论文
 - Teaching：8 门课程与 4 份公开讲义
-- Talks：3 场学术报告
+- Other Writings：其他写作（含小说）
 - CV：完整学术履历及 PDF 下载
 
 ## 本地预览
@@ -28,7 +28,7 @@ bundle exec jekyll serve
 - `_pages/about.md`：首页
 - `_pages/publications.md`：论文与预印本列表
 - `_pages/teaching.md`：教学与讲义
-- `_pages/talks.md`：学术报告
+- `_pages/Other_Writings.md`：其他写作
 - `_pages/cv.md`：完整履历
 - `files/Xiao-Kan-Guo-CV.pdf`：可下载的简历 PDF
 - `images/guo.jpg`：首页头像
