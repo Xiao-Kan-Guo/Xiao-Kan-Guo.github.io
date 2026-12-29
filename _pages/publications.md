@@ -40,7 +40,7 @@ author_profile: true
 4. **X.-K. Guo** and X.-K. Pang, "Double null coordinates for Kerr-Vaidya spacetime," [arXiv:2611.16141](https://arxiv.org/abs/2611.16141).
 5. **X.-K. Guo** and Z. Huang, "Jensen-Mercer two-sided bounds for entropy production rate," [arXiv:2610.34112](https://arxiv.org/abs/2610.34112).
 6. X.-K. Pang and **X.-K. Guo**, "Pseudo-spectral methods in gravitational lensing: Spin precession in loop quantum black hole spacetimes," [arXiv:2610.18064](https://arxiv.org/abs/2610.18064).
-7. **X.-K. Guo** and Z. Huang, "On thermalization in random free fermions: Statistical origins and energy-dependent ETH structure," [arXiv:2610.01414](https://arxiv.org/abs/2610.01414).
+7. **X.-K. Guo** and Z. Huang, "Single-particle chaos and many-body integrability in random free fermions", [arXiv:2610.01414](https://arxiv.org/abs/2610.01414).
 8. **X.-K. Guo** and Z. Huang, "Information-geometric bounds on nonequilibrium relaxation in quantum Markov dynamics," [arXiv:2609.09599](https://arxiv.org/abs/2609.09599).
 9. **X.-K. Guo**, "Duru-Kleinert path integral in unimodular quantum cosmology," [arXiv:2608.18983](https://arxiv.org/abs/2608.18983).
 10. **X.-K. Guo** and S.-P. Song, "A no-go study on gravitational helicity in connection variables," [arXiv:2605.27493](https://arxiv.org/abs/2605.27493).
