@@ -16,21 +16,21 @@ author_profile: true
 7. Z.-q. Huang and **X.-K. Guo**, "Subsystem eigenstate thermalization hypothesis for translation invariant systems," *Phys. Rev. E* **109**, 054120 (2024). [DOI](https://doi.org/10.1103/physreve.109.054120)
 8. **X.-K. Guo** and Z.-q. Huang, "On the relation between quantum Darwinism and approximate quantum Markovianity," *Phys. Lett. A* **491**, 129204 (2023). [DOI](https://doi.org/10.1016/j.physleta.2023.129204)
 9. Z. Li, **X.-K. Guo**, and F.-Q. Yuan, "Energy extraction from rotating regular black hole via Comisso-Asenjo mechanism," *Phys. Rev. D* **108**, 044067 (2023). [DOI](https://doi.org/10.1103/physrevd.108.044067)
-10. Z.-q. Huang and **X.-K. Guo**<sup>*</sup>, "Classical and quantum parts of conditional mutual information for open quantum systems," *Phys. Rev. A* **106**, 042412 (2022). [DOI](https://doi.org/10.1103/physreva.106.042412)
+10. Z.-q. Huang and **X.-K. Guo**∗, "Classical and quantum parts of conditional mutual information for open quantum systems," *Phys. Rev. A* **106**, 042412 (2022). [DOI](https://doi.org/10.1103/physreva.106.042412)
 11. **X.-K. Guo**, "Space from entanglement: An information geometric perspective," *Int. J. Geom. Methods Mod. Phys.* **19**, 2250009 (2022). [DOI](https://doi.org/10.1142/s0219887822500098)
-12. Z.-q. Huang and **X.-K. Guo**<sup>*</sup>, "Quantifying non-Markovianity via conditional mutual information," *Phys. Rev. A* **104**, 032212 (2021). [DOI](https://doi.org/10.1103/physreva.104.032212)
-13. Z. Li, Y.-j. Gao, and **X.-K. Guo**<sup>*</sup>, "Weak cosmic censorship conjecture in higher-dimensional black holes with nonlinear electrodynamic sources," *Phys. Lett. B* **817**, 136303 (2021). [DOI](https://doi.org/10.1016/j.physletb.2021.136303)
+12. Z.-q. Huang and **X.-K. Guo**∗, "Quantifying non-Markovianity via conditional mutual information," *Phys. Rev. A* **104**, 032212 (2021). [DOI](https://doi.org/10.1103/physreva.104.032212)
+13. Z. Li, Y.-j. Gao, and **X.-K. Guo**∗, "Weak cosmic censorship conjecture in higher-dimensional black holes with nonlinear electrodynamic sources," *Phys. Lett. B* **817**, 136303 (2021). [DOI](https://doi.org/10.1016/j.physletb.2021.136303)
 14. **X.-K. Guo**, "Contextual extensions of quantum gravity models," *Int. J. Geom. Methods Mod. Phys.* **18**, 2150085 (2021). [DOI](https://doi.org/10.1142/s0219887821500857)
 15. **X.-K. Guo**, "Thermofield double states in group field theory," *Int. J. Mod. Phys. A* **36**, 2150008 (2021). [DOI](https://doi.org/10.1142/s0217751x21500081)
 16. **X.-K. Guo**, "Tensor networks for quantum causal histories," *J. Phys. A: Math. Theor.* **53**, 125301 (2020). [DOI](https://doi.org/10.1088/1751-8121/ab757e)
-17. Z.-q. Huang and **X.-K. Guo**<sup>*</sup>, "Lieb-Robinson bound at finite temperatures," *Phys. Rev. E* **97**, 062131 (2018). [DOI](https://doi.org/10.1103/physreve.97.062131)
+17. Z.-q. Huang and **X.-K. Guo**∗, "Lieb-Robinson bound at finite temperatures," *Phys. Rev. E* **97**, 062131 (2018). [DOI](https://doi.org/10.1103/physreve.97.062131)
 18. **X.-K. Guo** and Q.-y. Cai, "Hidden messenger from quantum geometry: Towards information conservation in quantum gravity," *Mod. Phys. Lett. A* **33**, 1850103 (2018). [DOI](https://doi.org/10.1142/s0217732318501031)
 19. **X.-K. Guo**, "Transition probability spaces in loop quantum gravity," *J. Math. Phys.* **59**, 032302 (2018). Editor's Pick. [DOI](https://doi.org/10.1063/1.5022662)
 20. **X.-K. Guo**, "Geometry and symmetric coherent states of three qubits systems," *Int. J. Theor. Phys.* **55**, 2824 (2016). [DOI](https://doi.org/10.1007/s10773-015-2915-5)
 21. **X.-K. Guo**, "On some information-geometric aspects of Hawking radiation as tunneling," *Int. J. Theor. Phys.* **54**, 3699 (2015). [DOI](https://doi.org/10.1007/s10773-015-2606-2)
 22. **X.-K. Guo** and Q.-y. Cai, "Information recovery with Hawking radiation from dynamical horizons," *Int. J. Theor. Phys.* **53**, 2980 (2014). [DOI](https://doi.org/10.1007/s10773-014-2095-8)
 
-<sup>*</sup> Corresponding author.
+∗ Corresponding author.
 
 ## Preprints
 
