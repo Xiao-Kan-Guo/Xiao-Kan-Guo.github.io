@@ -52,3 +52,7 @@ author_profile: true
 
 - **X.-K. Guo**, *On Some Topics in Loop Quantum Gravity*, Ph.D. thesis, University of Chinese Academy of Sciences, 2018. Advisor: Qing-Yu Cai. (Chinese title: 圈量子引力中若干问题研究)
 - **X.-K. Guo**, *From Information to Black Hole*, Master's thesis, Shanghai Normal University, 2016. Advisor: Hong-Sheng Zhang. (Chinese title: 从信息到黑洞：信息论方法在黑洞物理中的应用研究)
+
+## Novels
+
+-《戰國演義：日本戰國一百五十年演義》(files/戰國演義.pdf)
